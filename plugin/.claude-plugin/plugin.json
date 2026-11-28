@@ -1,0 +1,19 @@
+{
+  "name": "viz-advisor",
+  "displayName": "Viz Advisor",
+  "version": "0.1.4",
+  "description": "Decides which visual to use in a presentation or an application: chart, diagram, table, KPI tile, sentence or a set of them, with why, what to avoid and encoding hints. Selection only; building the visual is left to other skills.",
+  "author": {
+    "name": "José Silva"
+  },
+  "homepage": "https://zepedro.com/plugins/viz-advisor/",
+  "repository": "https://github.com/zepedrosilva/viz-advisor",
+  "license": "MIT",
+  "keywords": [
+    "visualization",
+    "charts",
+    "dashboards",
+    "presentations",
+    "diagrams"
+  ]
+}
