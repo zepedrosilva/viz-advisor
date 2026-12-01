@@ -40,6 +40,9 @@ Selection anti-patterns, each with its replacement. Use in step 7 before stating
 | Error bars for a general audience | Often misread | Quantile dotplot or frequency framing | VIZ:UNC-02 |
 | Bare point estimate when the decision depends on the range | Hides the risk | Add the range | VIZ:UNC-04 |
 | Oversized diagram | Cannot be followed | Split into views | VIZ:DGM-02 |
+| Sunburst to compare sizes | Angles are read poorly and outer slices look larger for the same value (S9) | Treemap or indented table; a sunburst only for structure or drill-down in `app-explore` (assumption) | VIZ:SHP-04, VIZ:DEC-05 |
+| Streamgraph for exact values | No y axis and no clear zero baseline, so values cannot be read (S11) | Lines or small multiples; an interactive streamgraph only for the shape over time, for trained readers (S11 vendor; trained readers assumption) | VIZ:SHP-01, VIZ:DEC-05 |
+| Split violin for `general` or `exec` readers | Smoothing can extend past the data, and mirroring adds little (S10, S12) | Histogram or cumulative distribution | VIZ:FRM-09, VIZ:DEC-05 |
 
 ## Flag (MAY)
 
