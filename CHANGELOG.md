@@ -4,6 +4,10 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+### Added
+
+- Tornado rule (VIZ:FRM-13) and unfamiliar-form rule (VIZ:DEC-05), three avoid rows (sunburst, streamgraph, split violin), and refinements to VIZ:FRM-08, VIZ:FRM-09 and VIZ:FRM-10.
+
 ## [0.1.4] - 2026-11-28
 
 First public release, in its own repository.

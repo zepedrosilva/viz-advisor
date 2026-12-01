@@ -214,3 +214,32 @@ This addendum supersedes the "Draft rules" table above and the statement in trac
 - Ideas not adopted: dual axis as "never" (kept as a flag), and all colour, mark, interaction and component material (implementation).
 - The rules citing only D are labelled assumptions in the catalogue, because the brief has no independent source for them. Replace the label when one is found.
 - Aging fact: the skill is bundled and changes with Claude Code releases. Recheck by 2027-02-18.
+
+## Addendum (2026-12-01, review of unusual chart types)
+
+Prompted by a practitioner article on ten unusual charts. The article is not cited as evidence: it is one author's opinion with self-assigned scores. Independent sources were read for the claims below; a first pass by a research agent was re-checked by fetching each page.
+
+### Sources added (S5 to S13, listed in `rules.md`)
+
+| Code | Label | What was checked |
+|---|---|---|
+| S5 | standard (journal article, abstract) | Tornado diagrams summarise the impact of many independent variables; spiderplots show more about fewer variables; the two are complementary |
+| S6 | practitioner (forum contributors, not Tufte) | Correlated inputs held fixed understate sensitivity; p50 of inputs is wrong on skewed distributions |
+| S7 | practitioner | Coloured density contours only work for two or three clearly separated groups |
+| S8 | practitioner | Overplotting workarounds listed: dot size, transparency, 2D density, sampling, highlighting, grouping, faceting, jittering, 3D, marginal distribution. The page gives no priority order |
+| S9 | practitioner | Sunburst: angles are hard to read; outer slices look larger for the same value; labels are hard |
+| S10 | research (a design proposal, not a user study) | Mirroring the density adds little statistically; raincloud can confuse with extreme numbers of points; bars may suffice for counts and proportions; kernel smoothing is adjustable |
+| S11 | vendor | Streamgraph: no negative values, no readable y axis, best as an interactive exploratory tool (attributed to Andy Kirk) |
+| S12 | vendor | seaborn: `cut=0` limits the violin to the range of the data; violins can be split |
+| S13 | research | Common graphs are less memorable than unique visualization types; the abstract does not address comprehension |
+
+### Not verified, so not cited as support
+
+- Stasko et al. 2000 (sunburst as good as or better than a treemap on first use) and Thudt et al. 2016 (streamgraph value comparison): abstract-level claims only, PDFs not read. The sunburst exception in `avoid.md` is therefore an assumption.
+- "A table may beat a tornado for few inputs": not seen in S6; the fallback in VIZ:FRM-13 is an assumption.
+- Reading cost of unfamiliar chart forms: no study found that measures it. VIZ:DEC-05 is an assumption.
+- Marginal totals on a heatmap: no study found; inferred from the accuracy ranking in A2.
+
+### Skipped on purpose
+
+Waffle chart (no study; the pie threshold and stat tile already cover a single share) and the treemap bar (packs several takeaways into one visual, against VIZ:MED-04).
